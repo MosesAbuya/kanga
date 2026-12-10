@@ -1020,7 +1020,7 @@ section {
   display: block;
   font-size: clamp(1.35rem, 1.8vw, 1.65rem);
   font-family: var(--font-serif);
-  font-weight: 400;
+  font-weight: 500;
   letter-spacing: 0.015em;
   line-height: 1;
   white-space: nowrap;
@@ -2028,15 +2028,18 @@ html.has-scroll-reveal .next-step-grid > .motion-card:nth-child(2) {
 
   .scroll-hero-copy {
     right: var(--gutter-outer);
-    bottom: clamp(10rem, 19vh, 12rem);
+    top: 46%;
+    bottom: auto;
+    transform: translateY(-50%);
   }
 
   .scroll-hero-slide:first-child img {
-    object-position: 48% 54%;
+    object-position: 46% 54%;
   }
 
   .scroll-hero-school-name {
     font-size: clamp(2.5rem, 10vw, 4rem);
+    font-weight: 500;
   }
 
   .scroll-hero-motto {
@@ -2044,7 +2047,7 @@ html.has-scroll-reveal .next-step-grid > .motion-card:nth-child(2) {
   }
 
   .scroll-hero-cue {
-    bottom: 5.35rem;
+    bottom: 1rem;
   }
 
   .scroll-hero-meta {
@@ -2057,7 +2060,8 @@ html.has-scroll-reveal .next-step-grid > .motion-card:nth-child(2) {
   }
 
   .scroll-hero-actions {
-    bottom: 1.75rem;
+    top: 56%;
+    bottom: auto;
     gap: 0.4rem;
   }
 
