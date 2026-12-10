@@ -2028,7 +2028,7 @@ html.has-scroll-reveal .next-step-grid > .motion-card:nth-child(2) {
 
   .scroll-hero-copy {
     right: var(--gutter-outer);
-    top: 46%;
+    top: 49%;
     bottom: auto;
     transform: translateY(-50%);
   }
@@ -2060,7 +2060,7 @@ html.has-scroll-reveal .next-step-grid > .motion-card:nth-child(2) {
   }
 
   .scroll-hero-actions {
-    top: 56%;
+    top: 59%;
     bottom: auto;
     gap: 0.4rem;
   }
