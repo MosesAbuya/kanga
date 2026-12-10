@@ -1,0 +1,50 @@
+{
+  "name": "Kanga High School",
+  "shortName": "Kanga",
+  "officialName": "Kanga Senior School",
+  "motto": "Excellence and Faithful Service",
+  "vision": "To be an icon of excellence",
+  "mission": "To provide holistic, high-discipline secondary education that nurtures intellectual distinction, moral integrity, leadership, and lifelong service to society.",
+  "values": [
+    "Academic Excellence and Intellectual Curiosity",
+    "Discipline and Personal Accountability",
+    "Brotherhood and Continuity",
+    "Integrity and Faithful Service"
+  ],
+  "address": "Kisii-Migori Highway, South Kamagambo, Rongo",
+  "location": {
+    "latitude": -0.8117033,
+    "longitude": 34.5891747,
+    "mapUrl": "https://maps.app.goo.gl/BaBZLn5ztrAJqKbY7",
+    "directionsUrl": "https://www.google.com/maps/dir/?api=1&destination=-0.8117033%2C34.5891747&travelmode=driving"
+  },
+  "poBox": "P.O. Box 4 – 40404, Rongo, Kenya",
+  "phones": ["0713 433 891", "059-44032", "059-42055"],
+  "email": "kanganationalschool@gmail.com",
+  "officeHours": "Monday to Friday, 8:00 AM – 4:30 PM / 5:00 PM (confirm exact closing time)",
+  "socials": [
+    { "label": "KOBA Website", "href": "https://koba.co.ke/" }
+  ],
+  "koba": {
+    "url": "https://koba.co.ke/",
+    "email": "info@koba.co.ke",
+    "tagline": "One Brotherhood. One Legacy. Lifelong Impact."
+  },
+  "identifiers": {
+    "knecCode": "44700006",
+    "uic": "9KQC",
+    "founded": 1985,
+    "nationalStatusYear": 2012,
+    "cbeTransition": 2026
+  },
+  "verify": {
+    "annualFee": true,
+    "principal": true,
+    "kcse2024": true,
+    "enrolment": true,
+    "nameUsage": true,
+    "contactDetails": true,
+    "officeHoursExact": true,
+    "choirPublic": true
+  }
+}

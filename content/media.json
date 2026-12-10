@@ -1,0 +1,617 @@
+[
+  {
+    "slug": "TBD-after-inspection-01",
+    "original": "672673506_2878740569131096_6237661530729271633_n.jpg",
+    "width": 720,
+    "height": 360,
+    "format": "jpeg",
+    "aspectRatio": 2,
+    "isLandscape": true,
+    "isLowRes": true,
+    "isHeroCandidate": false,
+    "alt": "Kanga High School - TBD After Inspection 01",
+    "focalPoint": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "placeholder": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAADwAgCdASoUAAoAPzmIulO0qSWkMAgCkCcJYwCw7C5JAAD79wHWnp7Tx6zI34AA",
+    "usage": "unknown; inspect first",
+    "processedAt": "2026-12-09T05:35:45.996Z"
+  },
+  {
+    "slug": "TBD-after-inspection-02",
+    "original": "684161298_122179346324926808_2443492478601174599_n.jpg",
+    "width": 720,
+    "height": 479,
+    "format": "jpeg",
+    "aspectRatio": 1.5031315240083507,
+    "isLandscape": true,
+    "isLowRes": true,
+    "isHeroCandidate": false,
+    "alt": "Kanga High School - TBD After Inspection 02",
+    "focalPoint": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "placeholder": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADQAgCdASoUAA0APzmGulOvKKWisAgB4CcJQBOgBaSAAP7VVgJe5aKG/4/3O2urt14AAA==",
+    "usage": "unknown; inspect first",
+    "processedAt": "2026-12-09T05:35:53.468Z"
+  },
+  {
+    "slug": "TBD-after-inspection-03",
+    "original": "684270420_122179346156926808_8669387127673858058_n.jpg",
+    "width": 480,
+    "height": 640,
+    "format": "jpeg",
+    "aspectRatio": 0.75,
+    "isLandscape": false,
+    "isLowRes": true,
+    "isHeroCandidate": false,
+    "alt": "Kanga High School - TBD After Inspection 03",
+    "focalPoint": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "placeholder": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADwAgCdASoUABsAPzmMwFe0qScpqAqqkCcJZwAAP9PKAAD+qS2sl9+ZT8avHgcG1N/XngAA",
+    "usage": "unknown; inspect first",
+    "processedAt": "2026-12-09T05:35:57.843Z"
+  },
+  {
+    "slug": "admin-block-closeup",
+    "original": "admin block closeup.jpg",
+    "width": 1080,
+    "height": 639,
+    "format": "jpeg",
+    "aspectRatio": 1.6901408450704225,
+    "isLandscape": true,
+    "isLowRes": true,
+    "isHeroCandidate": false,
+    "alt": "Kanga High School - Admin Block Closeup",
+    "focalPoint": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "placeholder": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAAAwAwCdASoUAAwAPzmIulO/qSWisAgD8CcJZQC7ADZu0fEAAP0x+KoK00MudYz39L0VuAAA",
+    "usage": [
+      "campus/facilities",
+      "founders-legacy"
+    ],
+    "processedAt": "2026-12-09T05:36:07.452Z"
+  },
+  {
+    "slug": "admin-block-perspective",
+    "original": "admin block perspective 2.jpg",
+    "width": 2040,
+    "height": 1530,
+    "format": "jpeg",
+    "aspectRatio": 1.3333333333333333,
+    "isLandscape": true,
+    "isLowRes": false,
+    "isHeroCandidate": false,
+    "alt": "Kanga High School - Admin Block Perspective",
+    "focalPoint": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "placeholder": "data:image/webp;base64,UklGRjwAAABXRUJQVlA4IDAAAADwAgCdASoUAA8APzmEuVOvKKWisAgB4CcJYgC7ADLxQAD98fdxNafkKhSd7xAAAAA=",
+    "usage": [
+      "about/our-story",
+      "campus/facilities",
+      "visit-open-days"
+    ],
+    "processedAt": "2026-12-09T05:36:31.071Z"
+  },
+  {
+    "slug": "administration-block",
+    "original": "administration block.jpg",
+    "width": 720,
+    "height": 359,
+    "format": "jpeg",
+    "aspectRatio": 2.0055710306406684,
+    "isLandscape": true,
+    "isLowRes": true,
+    "isHeroCandidate": false,
+    "alt": "Kanga High School - Administration Block",
+    "focalPoint": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "placeholder": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAADQAgCdASoUAAoAPzmGuVQvKSWjMAgB4CcJZwAAifQAAP7qQJsFcYxQAAA=",
+    "usage": [
+      "campus",
+      "admissions/fees-requirements",
+      "about"
+    ],
+    "processedAt": "2026-12-09T05:36:35.125Z"
+  },
+  {
+    "slug": "assembly",
+    "original": "assembly.jpg",
+    "width": 1600,
+    "height": 900,
+    "format": "jpeg",
+    "aspectRatio": 1.7777777777777777,
+    "isLandscape": true,
+    "isLowRes": false,
+    "isHeroCandidate": false,
+    "alt": "Kanga High School - Assembly",
+    "focalPoint": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "placeholder": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAADQAgCdASoUAAsAPzmGuVOvKSWisAgB4CcJZwAAhAwAAP7Roi0T2rbAAAA=",
+    "usage": [
+      "founders-legacy",
+      "campus/founders-park"
+    ],
+    "processedAt": "2026-12-09T05:36:50.969Z"
+  },
+  {
+    "slug": "band-during-assembly",
+    "original": "band during assembly.jpg",
+    "width": 1600,
+    "height": 900,
+    "format": "jpeg",
+    "aspectRatio": 1.7777777777777777,
+    "isLandscape": true,
+    "isLowRes": false,
+    "isHeroCandidate": false,
+    "alt": "Kanga High School - Band During Assembly",
+    "focalPoint": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "placeholder": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAADQAgCdASoUAAsAPzmGulQ+qSWssAgD0CcJaQAAfj4AAP60t8MF0qLd704QAA==",
+    "usage": [
+      "home life section",
+      "student-life/music-choir",
+      "traditions"
+    ],
+    "processedAt": "2026-12-09T05:37:06.032Z"
+  },
+  {
+    "slug": "band-portrait",
+    "original": "band portrait.jpg",
+    "width": 605,
+    "height": 1280,
+    "format": "jpeg",
+    "aspectRatio": 0.47265625,
+    "isLandscape": false,
+    "isLowRes": true,
+    "isHeroCandidate": false,
+    "alt": "Kanga High School - Band Portrait",
+    "focalPoint": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "placeholder": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAABwAwCdASoUACoAPzmSv1k/qacqJWsz8CcJZwDLLA6PzYMFQwAA/o8fDOgIwZeY9euLaCV8UWAgtvS1r4AAAA==",
+    "usage": [
+      "student-life/music-choir",
+      "pathways/arts-sports-science"
+    ],
+    "processedAt": "2026-12-09T05:37:14.773Z"
+  },
+  {
+    "slug": "central-arena-portrait",
+    "original": "central aren aportrait.jpg",
+    "width": 867,
+    "height": 1156,
+    "format": "jpeg",
+    "aspectRatio": 0.75,
+    "isLandscape": false,
+    "isLowRes": true,
+    "isHeroCandidate": false,
+    "alt": "Kanga High School - Central Arena Portrait",
+    "focalPoint": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "placeholder": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAABwAwCdASoUABsAPzl8uFO0pyUit/VYApAnCWMAnTM5R/s+EoAA+9btEFE4Lkdl+IQ3Rsw1quHTqsoy0joAAA==",
+    "usage": [
+      "student-life/sports-athletics"
+    ],
+    "note": "Original filename has a typo; handle exactly as central aren aportrait.jpg.",
+    "processedAt": "2026-12-09T05:37:25.743Z"
+  },
+  {
+    "slug": "central-arena",
+    "original": "central arena.jpg",
+    "width": 2048,
+    "height": 1536,
+    "format": "jpeg",
+    "aspectRatio": 1.3333333333333333,
+    "isLandscape": true,
+    "isLowRes": false,
+    "isHeroCandidate": true,
+    "alt": "Kanga High School - Central Arena",
+    "focalPoint": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "placeholder": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAADwAgCdASoUAA8APzmEuVO0qKWisAgCkCcJYgC7AC3uAAD+kbpKSJj2cVP6XFx2oRGxNYAA",
+    "usage": [
+      "home life section",
+      "campus/facilities",
+      "sports-athletics",
+      "gallery"
+    ],
+    "processedAt": "2026-12-09T05:37:58.389Z"
+  },
+  {
+    "slug": "gate-at-night",
+    "original": "gate at night.jpg",
+    "width": 544,
+    "height": 960,
+    "format": "jpeg",
+    "aspectRatio": 0.5666666666666667,
+    "isLandscape": false,
+    "isLowRes": true,
+    "isHeroCandidate": true,
+    "alt": "Kanga High School - Gate At Night",
+    "focalPoint": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "placeholder": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAABwAwCdASoUACMAPzmMu1ivKKWjqrgKAeAnCWcA0qwPAQo11gAA/uug0q/ETDmp2gEio3gAAAA=",
+    "usage": [
+      "campus",
+      "404 page",
+      "gallery",
+      "possible alternate hero"
+    ],
+    "processedAt": "2026-12-09T05:38:04.596Z"
+  },
+  {
+    "slug": "kanga-band",
+    "original": "kanga band.jpg",
+    "width": 1280,
+    "height": 960,
+    "format": "jpeg",
+    "aspectRatio": 1.3333333333333333,
+    "isLandscape": true,
+    "isLowRes": true,
+    "isHeroCandidate": false,
+    "alt": "Kanga High School - Kanga Band",
+    "focalPoint": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "placeholder": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAADwAgCdASoUAA8APzmGvFQ0qSYkMAgCkCcJZQC/ODeWAAD+K2M7jqF5LwgAAA==",
+    "usage": [
+      "student-life/music-choir",
+      "home pathways row (Arts)"
+    ],
+    "processedAt": "2026-12-09T05:38:17.375Z"
+  },
+  {
+    "slug": "kanga-students-in-library",
+    "original": "kanga students lin library.jpg",
+    "width": 650,
+    "height": 361,
+    "format": "jpeg",
+    "aspectRatio": 1.8005540166204985,
+    "isLandscape": true,
+    "isLowRes": true,
+    "isHeroCandidate": false,
+    "alt": "Kanga High School - Kanga Students In Library",
+    "focalPoint": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "placeholder": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAACQAgCdASoUAAsALvmczmclLy8vDwD4SxgFp0K8AADFrNB8TOTP6ulO1uAAAA==",
+    "usage": [
+      "academics",
+      "library-laboratories",
+      "social-sciences",
+      "home pathways row"
+    ],
+    "note": "Original filename has a typo (lin).",
+    "processedAt": "2026-12-09T05:38:21.329Z"
+  },
+  {
+    "slug": "kanga-trophy",
+    "original": "kanga trophy.webp",
+    "width": 640,
+    "height": 427,
+    "format": "webp",
+    "aspectRatio": 1.4988290398126465,
+    "isLandscape": true,
+    "isLowRes": true,
+    "isHeroCandidate": false,
+    "alt": "Kanga High School - Kanga Trophy",
+    "focalPoint": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "placeholder": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAADQAgCdASoTAA0APzmGuVO0qSWisAgCkCcJQBfnBc/QAP6pLQg/WkwLSnQmAAAA",
+    "usage": [
+      "home results highlight",
+      "academics",
+      "kcse-results",
+      "merit-awards"
+    ],
+    "processedAt": "2026-12-09T05:38:27.672Z"
+  },
+  {
+    "slug": "school-bus",
+    "original": "school bus.jpg",
+    "width": 720,
+    "height": 540,
+    "format": "jpeg",
+    "aspectRatio": 1.3333333333333333,
+    "isLandscape": true,
+    "isLowRes": true,
+    "isHeroCandidate": false,
+    "alt": "Kanga High School - School Bus",
+    "focalPoint": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "placeholder": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAADwAgCdASoUAA8APzmEulO0qKWisAgCkCcJYwDG9C1yAAD+tAzCUYScRMxPMAAA",
+    "usage": [
+      "about/location",
+      "contact/directions"
+    ],
+    "processedAt": "2026-12-09T05:38:32.997Z"
+  },
+  {
+    "slug": "students-assembled",
+    "original": "students assembled.jpg",
+    "width": 1553,
+    "height": 992,
+    "format": "jpeg",
+    "aspectRatio": 1.565524193548387,
+    "isLandscape": true,
+    "isLowRes": true,
+    "isHeroCandidate": true,
+    "alt": "Kanga High School - Students Assembled",
+    "focalPoint": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "placeholder": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAADwAgCdASoUAA0APzmEulOvKKWoMAgB4CcJZwDKAC5JAAD+6B/SpniykmaD0AAA",
+    "usage": [
+      "home hero alternate",
+      "about/traditions",
+      "admissions",
+      "student-leadership",
+      "parents-pta"
+    ],
+    "processedAt": "2026-12-09T05:38:50.283Z"
+  },
+  {
+    "slug": "students-county-assembly-tour-1",
+    "original": "students at county assembly tour.jpg",
+    "width": 1620,
+    "height": 999,
+    "format": "jpeg",
+    "aspectRatio": 1.6216216216216217,
+    "isLandscape": true,
+    "isLowRes": false,
+    "isHeroCandidate": false,
+    "alt": "Kanga High School - Students County Assembly Tour 1",
+    "focalPoint": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "placeholder": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADwAgCdASoUAAwAPzmIuVQ+qSWjMAgD0CcJYwC7AC5JAAD+3ye6uZXkFkx0SpPXi81XhVE3D0OPwAAA",
+    "usage": [
+      "clubs-societies",
+      "humanities department",
+      "home life section"
+    ],
+    "processedAt": "2026-12-09T05:39:06.637Z"
+  },
+  {
+    "slug": "students-celebrating",
+    "original": "students celebrating.jpg",
+    "width": 1057,
+    "height": 1321,
+    "format": "jpeg",
+    "aspectRatio": 0.8001514004542014,
+    "isLandscape": false,
+    "isLowRes": true,
+    "isHeroCandidate": false,
+    "alt": "Kanga High School - Students Celebrating",
+    "focalPoint": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "placeholder": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAAAQAwCdASoUABkAPzmSu1i0qi0vKAqqkCcJZwDH5BmeRMAA/tr4QfoM3J4Y+Mg74cxJoccQtEAAAA==",
+    "usage": [
+      "home life section",
+      "kcse-results",
+      "student-life overview",
+      "news",
+      "alumni"
+    ],
+    "processedAt": "2026-12-09T05:39:23.716Z"
+  },
+  {
+    "slug": "students-county-assembly-tour-2",
+    "original": "students county assembly tour 2.jpg",
+    "width": 1599,
+    "height": 963,
+    "format": "jpeg",
+    "aspectRatio": 1.6604361370716512,
+    "isLandscape": true,
+    "isLowRes": true,
+    "isHeroCandidate": false,
+    "alt": "Kanga High School - Students County Assembly Tour 2",
+    "focalPoint": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "placeholder": "data:image/webp;base64,UklGRjgAAABXRUJQVlA4ICwAAADQAgCdASoUAAwAPzmEuVO+qKWkMAgD0CcJZwAAftCAAP7hnmM3bMEMEsmAAA==",
+    "usage": [
+      "clubs-societies",
+      "humanities department"
+    ],
+    "processedAt": "2026-12-09T05:39:39.789Z"
+  },
+  {
+    "slug": "students-gathered",
+    "original": "students gathered.jpg",
+    "width": 1620,
+    "height": 999,
+    "format": "jpeg",
+    "aspectRatio": 1.6216216216216217,
+    "isLandscape": true,
+    "isLowRes": false,
+    "isHeroCandidate": false,
+    "alt": "Kanga High School - Students Gathered",
+    "focalPoint": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "placeholder": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADwAgCdASoUAAwAPzmIuVQ+qSWjMAgD0CcJYwC7AC5JAAD+3ye6uZXkFkx0SpPXi81XhVE3D0OPwAAA",
+    "usage": [
+      "vision-mission-values",
+      "boarding",
+      "guidance-counselling",
+      "alumni/events"
+    ],
+    "processedAt": "2026-12-09T05:39:54.325Z"
+  },
+  {
+    "slug": "students-in-assembly",
+    "original": "students in assembly.jpg",
+    "width": 1600,
+    "height": 900,
+    "format": "jpeg",
+    "aspectRatio": 1.7777777777777777,
+    "isLandscape": true,
+    "isLowRes": false,
+    "isHeroCandidate": false,
+    "alt": "Kanga High School - Students In Assembly",
+    "focalPoint": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "placeholder": "data:image/webp;base64,UklGRjYAAABXRUJQVlA4ICoAAADQAgCdASoUAAsAPzmIuVQ0qSWkMAgCkCcJaQAAfqoAAP7YB91HPUIEAAA=",
+    "usage": [
+      "about",
+      "founders-park",
+      "home life section"
+    ],
+    "processedAt": "2026-12-09T05:40:09.265Z"
+  },
+  {
+    "slug": "students-in-computer-lab",
+    "original": "students in computer lab.jpg",
+    "width": 720,
+    "height": 960,
+    "format": "jpeg",
+    "aspectRatio": 0.75,
+    "isLandscape": false,
+    "isLowRes": true,
+    "isHeroCandidate": false,
+    "alt": "Kanga High School - Students In Computer Lab",
+    "focalPoint": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "placeholder": "data:image/webp;base64,UklGRkIAAABXRUJQVlA4IDYAAADwAgCdASoUABsAPzmMuVY0qawjqA1SkCcJZwAAXHLqgAD9/BtOzvV194rKLYUYPoYb7RLAAAA=",
+    "usage": [
+      "academics",
+      "stem pathway",
+      "home pathways row",
+      "technical-applied-sciences"
+    ],
+    "processedAt": "2026-12-09T05:40:16.610Z"
+  },
+  {
+    "slug": "students-seated",
+    "original": "students seated.jpg",
+    "width": 1620,
+    "height": 1001,
+    "format": "jpeg",
+    "aspectRatio": 1.6183816183816184,
+    "isLandscape": true,
+    "isLowRes": false,
+    "isHeroCandidate": false,
+    "alt": "Kanga High School - Students Seated",
+    "focalPoint": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "placeholder": "data:image/webp;base64,UklGRkAAAABXRUJQVlA4IDQAAAAwAwCdASoTAAwAPzmGuVO+qSWisAgD0CcJZwDE2CzcF9HoAP7k3ty3xg3OjknyVWjS8AAA",
+    "usage": [
+      "departments",
+      "boarding",
+      "spiritual-life",
+      "social-sciences"
+    ],
+    "processedAt": "2026-12-09T05:40:29.646Z"
+  },
+  {
+    "slug": "students-walking-admin-block",
+    "original": "students walking infornt of admin block.jpg",
+    "width": 2040,
+    "height": 1530,
+    "format": "jpeg",
+    "aspectRatio": 1.3333333333333333,
+    "isLandscape": true,
+    "isLowRes": false,
+    "isHeroCandidate": false,
+    "alt": "Kanga High School - Students Walking Admin Block",
+    "focalPoint": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "placeholder": "data:image/webp;base64,UklGRjoAAABXRUJQVlA4IC4AAADwAgCdASoUAA8APzmEuVOvKKWisAgB4CcJZwCw7C5JAAD+t+bT/+ht+/HFAAAA",
+    "usage": [
+      "about/our-story",
+      "how-to-join",
+      "community"
+    ],
+    "note": "Original filename has a typo (infornt).",
+    "processedAt": "2026-12-09T05:40:54.046Z"
+  },
+  {
+    "slug": "the-school-gate",
+    "original": "the school gate.jpg",
+    "width": 2048,
+    "height": 1369,
+    "format": "jpeg",
+    "aspectRatio": 1.495982468955442,
+    "isLandscape": true,
+    "isLowRes": false,
+    "isHeroCandidate": true,
+    "alt": "Kanga High School - The School Gate",
+    "focalPoint": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "placeholder": "data:image/webp;base64,UklGRj4AAABXRUJQVlA4IDIAAADwAgCdASoTAA0APzmIulQ/qSWjMAgD8CcJZQC7AC5JAAD99pi8wnYlO7k4RghQfAkAAA==",
+    "usage": [
+      "home hero",
+      "campus",
+      "contact",
+      "about/location",
+      "our-story"
+    ],
+    "processedAt": "2026-12-09T05:41:16.332Z"
+  },
+  {
+    "slug": "logo",
+    "original": "logo.png",
+    "width": 1254,
+    "height": 1254,
+    "format": "png",
+    "aspectRatio": 1,
+    "isLandscape": false,
+    "isLowRes": true,
+    "isHeroCandidate": false,
+    "alt": "Kanga High School - Logo",
+    "focalPoint": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "placeholder": "data:image/webp;base64,UklGRuQAAABXRUJQVlA4WAoAAAAQAAAAEwAAEwAAQUxQSIoAAAABuTJE9D80siJJciRLojn+9O7JFRR8AYTN/1gCGBgREzAB3z99ua7rw3m+w2+/HMeP43UR2Y2s7dJCaxrTmUZobu4yZZp2wymWR6fQsiyjnZO13F/yf2uajJiMLBMmloeXeXqWZbeybA3rFs2BteyOHKax7umFNe1W+M9Yk//bi2EtE63X1vw/uRlWUDggNAAAABADAJ0BKhQAFAA/OZbCWi8qpyQoCAHgJwllALOAFq1WAAD+3MU5xWTvSHp/AxG/CGQDqAA=",
+    "usage": [
+      "brand/logo"
+    ],
+    "processedAt": "2026-12-09T05:41:30.142Z"
+  }
+]

@@ -1,0 +1,59 @@
+{
+  "faqs": [
+    {
+      "question": "How does student placement work at Kanga High School?",
+      "category": "Admissions",
+      "answer": "Grade 9 to Grade 10 placement follows the Ministry of Education's centralised placement system."
+    },
+    {
+      "question": "What are the annual fees at Kanga High School?",
+      "category": "Fees and administration",
+      "answer": "The supplied figures are approximate: a gazetted annual cap of about Ksh 75,798 and a parent-paid amount of about Ksh 53,000 to Ksh 53,554 after subsidy. Confirm current fees against the Ministry of Education circular."
+    },
+    {
+      "question": "What are the PTA/uniform levies?",
+      "category": "Fees and administration",
+      "answer": "PTA and uniform levies may apply. Contact the school for the current fee structure and requirements."
+    },
+    {
+      "question": "What are the accounts office hours?",
+      "category": "Fees and administration",
+      "answer": "The supplied information lists Monday to Friday, 8:00 AM to 4:30 PM / 5:00 PM. Contact the school office to confirm its current closing time."
+    },
+    {
+      "question": "What boarding facilities are available?",
+      "category": "Boarding and wellbeing",
+      "answer": "The school information identifies student dormitories as part of the boarding facilities."
+    },
+    {
+      "question": "What student welfare support is listed?",
+      "category": "Boarding and wellbeing",
+      "answer": "The supplied profile lists general student welfare, counselling, and a Guidance, Counselling and Career Mentorship department. Contact the school to discuss individual support needs."
+    },
+    {
+      "question": "What is the KCSE mean score and university entry rate?",
+      "category": "Academics",
+      "answer": "See the KCSE Results page for the available multi-year performance data."
+    },
+    {
+      "question": "How can I contact the school?",
+      "category": "School information",
+      "answer": "The Contact page lists the school's phone numbers, email and postal address from the supplied profile. Confirm current details with the school before relying on them."
+    },
+    {
+      "question": "What is the current name of the school?",
+      "category": "School information",
+      "answer": "The supplied profile identifies Kanga Senior School as the current official name and Kanga High School as its historical and widely used name. Confirm public-facing name usage before publication."
+    },
+    {
+      "question": "What Senior School pathways are offered?",
+      "category": "Academics",
+      "answer": "The supplied profile lists STEM, Social Sciences, and Arts and Sports Science. See the Senior School Pathways page for the listed subject areas."
+    },
+    {
+      "question": "How can alumni connect with KOBA?",
+      "category": "Alumni",
+      "answer": "Visit koba.co.ke or email info@koba.co.ke for the Kanga Old Boys Association."
+    }
+  ]
+}

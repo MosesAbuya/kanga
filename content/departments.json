@@ -1,0 +1,46 @@
+{
+  "departments": [
+    {
+      "slug": "mathematics",
+      "name": "Department of Mathematics",
+      "summary": "Mathematics.",
+      "subjects": ["Mathematics"],
+      "image": "students-in-computer-lab"
+    },
+    {
+      "slug": "sciences",
+      "name": "Department of Sciences (Biology, Chemistry, Physics)",
+      "summary": "Biology, Chemistry and Physics.",
+      "subjects": ["Biology", "Chemistry", "Physics"],
+      "image": "students-in-computer-lab"
+    },
+    {
+      "slug": "languages",
+      "name": "Department of Languages (English and Kiswahili)",
+      "summary": "English and Kiswahili.",
+      "subjects": ["English", "Kiswahili"],
+      "image": "students-gathered"
+    },
+    {
+      "slug": "humanities",
+      "name": "Department of Humanities (History, Geography, CRE)",
+      "summary": "History, Geography and Christian Religious Education.",
+      "subjects": ["History", "Geography", "Christian Religious Education"],
+      "image": "students-county-assembly-tour-1"
+    },
+    {
+      "slug": "technical-applied-sciences",
+      "name": "Department of Technical and Applied Sciences (Computer Studies, Business Studies, Agriculture)",
+      "summary": "Computer Studies, Business Studies and Agriculture.",
+      "subjects": ["Computer Studies", "Business Studies", "Agriculture"],
+      "image": "students-in-computer-lab"
+    },
+    {
+      "slug": "guidance-counselling",
+      "name": "Department of Guidance, Counselling and Career Mentorship",
+      "summary": "Guidance, counselling and career mentorship.",
+      "subjects": ["Guidance", "Counselling", "Career Mentorship"],
+      "image": "students-seated"
+    }
+  ]
+}

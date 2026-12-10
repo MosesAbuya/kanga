@@ -1,0 +1,421 @@
+{
+  "/": {
+    "title": "Kanga High School",
+    "description": "Kanga Senior School, historically and widely known as Kanga High School, is a public boys' boarding Senior School in South Kamagambo, Rongo.",
+    "eyebrow": "Kanga Senior School · Cluster 1",
+    "heading": "Excellence and Faithful Service",
+    "intro": "A public boys' boarding Senior School in South Kamagambo, Rongo, historically and widely known as Kanga High School.",
+    "image": "the-school-gate",
+    "sections": [
+      {
+        "heading": "A school with a clear purpose",
+        "body": "Our motto is Excellence and Faithful Service. Our vision is to be an icon of excellence.",
+        "links": [
+          { "label": "Our story", "href": "/about/our-story" },
+          { "label": "Vision, mission and values", "href": "/about/vision-mission-values" }
+        ]
+      },
+      {
+        "heading": "Learning for the next chapter",
+        "body": "Kanga admitted its inaugural Grade 10 cohort in January 2026 under the Competency-Based Education rollout, alongside continuing 8-4-4 Form 3 and Form 4 classes.",
+        "links": [
+          { "label": "Explore Senior School pathways", "href": "/academics/senior-school-pathways" },
+          { "label": "Academic results", "href": "/academics/kcse-results" }
+        ]
+      },
+      {
+        "heading": "Life at Kanga",
+        "body": "Explore student life, the campus and the Kanga alumni community.",
+        "links": [
+          { "label": "Student life", "href": "/student-life" },
+          { "label": "Campus", "href": "/campus" },
+          { "label": "Alumni", "href": "/alumni" }
+        ]
+      }
+    ],
+    "cta": { "label": "How to join", "href": "/admissions/how-to-join" }
+  },
+  "/about": {
+    "title": "About Kanga High School",
+    "description": "Learn about Kanga Senior School, historically and widely known as Kanga High School, its history and purpose in South Kamagambo, Rongo.",
+    "eyebrow": "About Kanga",
+    "heading": "A school shaped by purpose and service",
+    "intro": "Kanga Senior School, historically and widely known as Kanga High School, is a public boys' boarding Senior School on the Kisii-Migori Highway in South Kamagambo, Rongo.",
+    "image": "students-in-assembly",
+    "sections": [
+      {
+        "heading": "Our story",
+        "body": "Established in 1985 through the initiative of the late Hezekiah Oyugi, Kanga admitted about 15 pioneer students before permanent structures were complete. The school moved to its permanent South Kamagambo campus in 1986.",
+        "links": [{ "label": "Read the school story", "href": "/about/our-story" }]
+      },
+      {
+        "heading": "Governance and purpose",
+        "body": "Excellence and Faithful Service is the school motto. The vision is to be an icon of excellence.",
+        "items": [
+          "Government of Kenya institution under the Ministry of Education.",
+          "Governance includes the Board of Management, Parents Association and Student Council."
+        ],
+        "links": [{ "label": "Vision, mission and values", "href": "/about/vision-mission-values" }]
+      }
+    ],
+    "cta": { "label": "Explore admissions", "href": "/admissions" }
+  },
+  "/about/our-story": {
+    "title": "Our Story",
+    "description": "Follow the history of Kanga High School from its founding in 1985 to the Senior School transition.",
+    "eyebrow": "Our story · Since 1985",
+    "heading": "A journey of learning and service",
+    "intro": "Kanga's history spans its founding in 1985, early academic milestones, National School status and the 2026 Senior School transition.",
+    "image": "admin-block-perspective",
+    "sections": [
+      {
+        "heading": "1985 · A school is founded",
+        "body": "Established through the initiative of the late Hezekiah Oyugi. The first cohort of about 15 pioneer students was admitted before permanent structures were complete."
+      },
+      {
+        "heading": "1986 · Home at Kamagambo",
+        "body": "The school moved to its permanent campus in South Kamagambo, Rongo. The pioneer students helped shape traditions, including the uniform. The late Joram Ayoo, recruited from Starehe Boys' Centre, became the first substantive principal; in 1986, Kanga topped regional O-Level and A-Level mock examinations."
+      },
+      {
+        "heading": "Late 1980s · A changing education system",
+        "body": "Kanga offered O-Level (KCE) and A-Level (KACE) programmes before transitioning to Kenya's 8-4-4 system."
+      },
+      {
+        "heading": "2012 · National School status",
+        "body": "The Ministry of Education elevated Kanga to National School status. The supplied profile says this enabled merit-based admission of top-performing learners from all 47 counties."
+      },
+      {
+        "heading": "January 2026 · Senior School",
+        "body": "Kanga Senior School (Cluster 1) admitted its inaugural Grade 10 cohort under the Competency-Based Education rollout, alongside continuing 8-4-4 Form 3 and Form 4 classes."
+      }
+    ],
+    "cta": { "label": "Our vision and values", "href": "/about/vision-mission-values" }
+  },
+  "/about/vision-mission-values": {
+    "title": "Vision, Mission and Values",
+    "description": "The motto, vision, mission and values of Kanga High School.",
+    "eyebrow": "What guides us",
+    "heading": "Excellence and Faithful Service",
+    "intro": "Our motto expresses the purpose at the heart of Kanga High School.",
+    "image": "students-gathered",
+    "sections": [
+      {
+        "heading": "Vision",
+        "body": "To be an icon of excellence."
+      },
+      {
+        "heading": "Mission",
+        "body": "To provide holistic, high-discipline secondary education that nurtures intellectual distinction, moral integrity, leadership, and lifelong service to society."
+      },
+      {
+        "heading": "Our values",
+        "items": [
+          "Academic Excellence and Intellectual Curiosity",
+          "Discipline and Personal Accountability",
+          "Brotherhood and Continuity",
+          "Integrity and Faithful Service"
+        ]
+      }
+    ],
+    "cta": { "label": "Explore academics", "href": "/academics" }
+  },
+  "/academics": {
+    "title": "Academics",
+    "description": "Explore Kanga Senior School academics, Senior School pathways and reported KCSE performance.",
+    "eyebrow": "Learning at Kanga",
+    "heading": "A strong academic tradition",
+    "intro": "Kanga combines its KCSE academic tradition with the three CBE Senior School pathways introduced in January 2026.",
+    "image": "students-in-computer-lab",
+    "sections": [
+      {
+        "heading": "Senior School pathways",
+        "body": "The Senior School framework offers STEM; Social Sciences; and Arts and Sports Science, with options described in the supplied school profile.",
+        "links": [{ "label": "Pathways overview", "href": "/academics/senior-school-pathways" }]
+      },
+      {
+        "heading": "Academic departments",
+        "items": [
+          "Mathematics",
+          "Sciences: Biology, Chemistry and Physics",
+          "Languages: English and Kiswahili",
+          "Humanities: History, Geography and Christian Religious Education",
+          "Technical and Applied Sciences: Computer Studies, Business Studies and Agriculture",
+          "Guidance, Counselling and Career Mentorship"
+        ]
+      },
+      {
+        "heading": "KCSE results",
+        "body": "Review the reported examination results. The 2024 candidate count is not supplied, and several source figures are approximate or require confirmation.",
+        "links": [{ "label": "View KCSE results", "href": "/academics/kcse-results" }]
+      }
+    ],
+    "cta": { "label": "Admissions", "href": "/admissions" }
+  },
+  "/academics/senior-school-pathways": {
+    "title": "Senior School Pathways",
+    "description": "An overview of the three Senior School pathways at Kanga Senior School.",
+    "eyebrow": "Grades 10 to 12",
+    "heading": "Choose a pathway to explore",
+    "intro": "Kanga Senior School (Cluster 1) admitted its inaugural Grade 10 cohort in January 2026 under the Competency-Based Education transition.",
+    "image": "students-in-computer-lab",
+    "sections": [
+      {
+        "heading": "STEM",
+        "body": "Science, Technology, Engineering and Mathematics.",
+        "items": [
+          "Pure Sciences: Physics, Chemistry and Biology",
+          "Applied Sciences and Technology: Computer Studies, ICT, Agriculture and Engineering tracks",
+          "Advanced Mathematics"
+        ]
+      },
+      {
+        "heading": "Social Sciences",
+        "body": "Humanities and citizenship; languages and literature; and business studies and economics.",
+        "items": [
+          "History and Government, Geography, Christian Religious Education / Religious Studies",
+          "English, Kiswahili and foreign languages"
+        ]
+      },
+      {
+        "heading": "Arts and Sports Science",
+        "body": "Performing Arts (Music, Drama, Film and Theatre), Visual Arts, and Physical Education and Competitive Sports Science."
+      },
+      {
+        "heading": "Transition in 2026",
+        "body": "The inaugural Grade 10 cohort was admitted in January 2026 alongside continuing 8-4-4 Form 3 and Form 4 classes."
+      }
+    ],
+    "cta": { "label": "How to join", "href": "/admissions/how-to-join" }
+  },
+  "/academics/kcse-results": {
+    "title": "KCSE Results and Performance",
+    "description": "Reported KCSE results at Kanga Senior School, with approximate and unverified figures identified in the content source.",
+    "eyebrow": "Academic record",
+    "heading": "KCSE performance",
+    "intro": "A summary of KCSE results recorded in the supplied school profile. Ranges, estimates and missing values are shown as reported; confirm them with the school before relying on them.",
+    "image": "kanga-trophy",
+    "data": "kcse",
+    "sections": [
+      {
+        "heading": "Checking an examination result",
+        "body": "The supplied profile lists KNEC SMS code 20076 and school code 44700006 for candidate-result enquiries. Follow current KNEC instructions when checking results."
+      },
+      {
+        "heading": "Figures requiring confirmation",
+        "body": "The 2025 profile gives a 96.6% to 98% university transition range alongside 480 of 497 candidates; that count calculates to approximately 96.6%. The 2024 candidate count is not provided, and the reported 2022 mean score of 9.9721 should be confirmed."
+      }
+    ],
+    "cta": { "label": "Explore academics", "href": "/academics" }
+  },
+  "/admissions": {
+    "title": "Admissions",
+    "description": "Find admissions guidance for Kanga Senior School and the Grade 10 placement process.",
+    "eyebrow": "Admissions",
+    "heading": "Your next step starts here",
+    "intro": "Kanga Senior School is a public boys' boarding Senior School. Grade 10 placement follows the Ministry of Education's centralised placement system.",
+    "image": "students-assembled",
+    "sections": [
+      {
+        "heading": "How to join",
+        "body": "Read about Grade 9 to Grade 10 placement, what to do after placement and where to find further guidance.",
+        "links": [{ "label": "How to join Kanga", "href": "/admissions/how-to-join" }]
+      },
+      {
+        "heading": "Fees and requirements",
+        "body": "See approximate fee information and note that annual fees and levies should be confirmed against the current official circular.",
+        "links": [{ "label": "Fees and requirements", "href": "/admissions/fees-requirements" }]
+      },
+      {
+        "heading": "Placement and support",
+        "body": "Placement is merit-based through the Ministry of Education system and admits learners from across Kenya. Kanga is listed as a regular boarding school with no specialized SNE unit on record; contact the school to discuss individual support needs."
+      },
+      {
+        "heading": "Common questions",
+        "body": "Find answers about placement, fees, boarding, school contacts and more.",
+        "links": [{ "label": "Browse admissions FAQs", "href": "/admissions/faqs" }]
+      }
+    ],
+    "cta": { "label": "Contact the school", "href": "/contact" }
+  },
+  "/admissions/how-to-join": {
+    "title": "How to Join Kanga",
+    "description": "Understand merit-based Ministry of Education placement for joining Kanga Senior School in Grade 10.",
+    "eyebrow": "Grade 10 placement",
+    "heading": "How to join Kanga",
+    "intro": "Grade 9 to Grade 10 placement is merit-based through the Ministry of Education's centralised system, not a direct application to the school.",
+    "image": "students-walking-admin-block",
+    "data": "admissions-journey",
+    "sections": [
+      {
+        "heading": "Follow the placement process",
+        "items": [
+          "Complete the Grade 9 KJSEA assessment and placement process through the Ministry of Education.",
+          "Review the placement outcome and reporting instructions issued through the official system.",
+          "Kanga is a Cluster 1 school; placement is based on merit and learner choice through the national system.",
+          "Contact the school using the details on this site if you need help understanding the next steps."
+        ]
+      },
+      {
+        "heading": "Preparing to report",
+        "body": "Reporting dates, required documents and current instructions should be confirmed in the official placement communication."
+      }
+    ],
+    "cta": { "label": "Fees and requirements", "href": "/admissions/fees-requirements" }
+  },
+  "/admissions/fees-requirements": {
+    "title": "Fees and Requirements",
+    "description": "Approximate fee guidance for Kanga Senior School, to be checked against current Ministry of Education circulars.",
+    "eyebrow": "Fees and requirements",
+    "heading": "Plan for the school year",
+    "intro": "The figures below are approximate values from the supplied school profile and require confirmation against current official guidance.",
+    "image": "administration-block",
+    "sections": [
+      {
+        "heading": "Approximate annual fee figures",
+        "items": [
+          "Gazetted annual cap: approximately Ksh 75,798.",
+          "Parent-paid amount after subsidy: approximately Ksh 53,000 to Ksh 53,554."
+        ],
+        "body": "These are approximate figures from the supplied profile. Government capitation subsidies, annual Ministry of Education circulars, PTA contributions and uniform levies affect the amount payable; confirm the current total with the school."
+      },
+      {
+        "heading": "Reporting requirements",
+        "body": "Use the reporting instructions issued through the official placement process. The current downloadable fee structure and requirements list have not been supplied."
+      },
+      {
+        "heading": "Accounts office",
+        "body": "The supplied profile lists Monday to Friday, 8:00 AM to either 4:30 PM or 5:00 PM. Confirm the current closing time with the school."
+      },
+      {
+        "heading": "Bursary and material support",
+        "body": "The Kanga Old Boys Association (KOBA) describes student access support through bursary and material assistance administered with the school. Availability and application details are not published here; contact KOBA or the school for current information.",
+        "links": [
+          { "label": "Contact KOBA", "href": "https://koba.co.ke/", "external": true },
+          { "label": "Contact the school", "href": "/contact" }
+        ]
+      }
+    ],
+    "cta": { "label": "Contact the school", "href": "/contact" }
+  },
+  "/student-life": {
+    "title": "Student Life",
+    "description": "Discover student life at Kanga Senior School, including sport, music, clubs and student leadership.",
+    "eyebrow": "Life at Kanga",
+    "heading": "Learning beyond the classroom",
+    "intro": "Student life includes boarding, academic enrichment, co-curricular activities and student leadership.",
+    "image": "band-during-assembly",
+    "showPhotoEssay": true,
+    "sections": [
+      {
+        "heading": "Sport and athletics",
+        "body": "The school profile lists football, rugby, basketball, volleyball, handball and track and field in Nyanza regional secondary-school sports."
+      },
+      {
+        "heading": "Clubs and societies",
+        "body": "Listed groups include Debate Club, Journalism Club, Scouting, Red Cross, Christian Union, Catholic Action and SDA student fellowships. Student leadership also includes a Student Council."
+      },
+      {
+        "heading": "Music and performance",
+        "body": "The school profile describes a choir that performs sacred and contemporary music and participates in the Kenya National Music Festivals. Named productions are not listed here pending confirmation of public-use permission. Kanga also competes in regional and national schools drama and film festivals."
+      },
+      {
+        "heading": "Science, civic learning and leadership",
+        "body": "Students take part in the Kenya Science and Engineering Fair (KSEF), Debate and Journalism clubs, and civic programmes. The Kenya Revenue Authority selected Kanga as a regional mentor institution for its Tax Ambassadors education campaigns."
+      }
+    ],
+    "cta": { "label": "Explore the campus", "href": "/campus" }
+  },
+  "/campus": {
+    "title": "Campus",
+    "description": "Find Kanga Senior School, historically known as Kanga High School, in South Kamagambo, Rongo, Migori County.",
+    "eyebrow": "South Kamagambo · Rongo",
+    "heading": "A place to learn and grow",
+    "intro": "Kanga Senior School is located on the Kisii-Migori Highway in South Kamagambo, Rongo Sub-County, Migori County, near Rongo Town.",
+    "image": "central-arena",
+    "showLocationMap": true,
+    "sections": [
+      {
+        "heading": "Learning spaces",
+        "body": "The supplied profile identifies multi-storey classroom blocks, science and computer laboratories, a central library, dining hall and student dormitories."
+      },
+      {
+        "heading": "Founder's Park",
+        "body": "Founder's Park is identified as a central ceremonial and administrative landmark used for school assemblies, stakeholder forums and public tender openings."
+      },
+      {
+        "heading": "Find the school",
+        "body": "South Kamagambo, Rongo Sub-County, Migori County, along the Kisii-Migori Highway.",
+        "links": [{ "label": "Contact and address details", "href": "/contact" }]
+      }
+    ],
+    "cta": { "label": "Admissions", "href": "/admissions" }
+  },
+  "/alumni": {
+    "title": "Alumni",
+    "description": "Connect with the Kanga Old Boys Association (KOBA), its alumni programmes and Kanga Senior School.",
+    "eyebrow": "Kanga alumni",
+    "heading": "One brotherhood. One legacy.",
+    "intro": "The Kanga Old Boys Association (KOBA) is the alumni body connecting former students with one another and Kanga. Its stated tagline is “One Brotherhood. One Legacy. Lifelong Impact.”",
+    "image": "students-celebrating",
+    "sections": [
+      {
+        "heading": "KOBA's role",
+        "body": "KOBA's stated vision is to sustain lifelong alumni connection, strengthen institutional continuity and serve as an alumni voice advancing the school's mission and community impact.",
+        "links": [{ "label": "Visit KOBA", "href": "https://koba.co.ke/", "external": true }]
+      },
+      {
+        "heading": "Programmes",
+        "items": [
+          "Student access support through bursary and material assistance administered with the school.",
+          "Academic merit recognition and post-secondary readiness mentorship.",
+          "Career networking, job and internship circulation, and intergenerational mentorship.",
+          "The annual KOBA Madaraka Day Networking and Mentorship Forum."
+        ],
+        "body": "The supplied profile describes KOBA as a formally registered association. Named alumni examples are omitted pending confirmation of permission for public use."
+      },
+      {
+        "heading": "Contact",
+        "body": "Email KOBA at info@koba.co.ke. For school contact details, visit the contact page.",
+        "links": [{ "label": "Contact Kanga Senior School", "href": "/contact" }]
+      }
+    ],
+    "cta": { "label": "Contact the school", "href": "/contact" }
+  },
+  "/contact": {
+    "title": "Contact Kanga Senior School",
+    "description": "Contact Kanga Senior School, historically known as Kanga High School, in South Kamagambo, Rongo, Migori County.",
+    "eyebrow": "Get in touch",
+    "heading": "Contact Kanga Senior School",
+    "intro": "For enquiries, use the school's published contact details below.",
+    "image": "the-school-gate",
+    "showLocationMap": true,
+    "sections": [
+      {
+        "heading": "Visit",
+        "body": "Kisii-Migori Highway, South Kamagambo, Rongo Sub-County, Migori County.",
+        "items": ["P.O. Box 4 – 40404, Rongo, Kenya"]
+      },
+      {
+        "heading": "Call or email",
+        "items": ["0713 433 891", "059-44032", "059-42055", "kanganationalschool@gmail.com"],
+        "body": "These details are transcribed from the supplied school profile and should be confirmed before relying on them."
+      },
+      {
+        "heading": "Office hours",
+        "body": "The supplied profile lists Monday to Friday, 8:00 AM to either 4:30 PM or 5:00 PM. Confirm the exact closing time with the school office."
+      }
+    ],
+    "cta": { "label": "How to join", "href": "/admissions/how-to-join" }
+  },
+  "/admissions/faqs": {
+    "title": "Parents' FAQs",
+    "description": "Answers to common questions about Kanga Senior School, placement, fees, boarding, student support and alumni.",
+    "eyebrow": "Questions and answers",
+    "heading": "Helpful answers for families",
+    "intro": "Browse verified information from the supplied school profile. Confirm time-sensitive details with the school.",
+    "image": "kanga-students-in-library",
+    "data": "faqs",
+    "sections": [],
+    "cta": { "label": "Contact the school", "href": "/contact" }
+  }
+}

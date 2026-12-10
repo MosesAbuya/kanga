@@ -1,0 +1,58 @@
+{
+  "years": [
+    {
+      "year": 2025,
+      "candidates": 497,
+      "meanScore": "9.40 to 9.43",
+      "meanGrade": "B",
+      "universityTransitionRate": "96.6% (480/497); source also reports 96.6% to 98% (confirm)",
+      "highlights": "27 A (plain), 108 A-, 123 B+, 119 B; lowest grade D+ (3 students)",
+      "verify": true
+    },
+    {
+      "year": 2024,
+      "candidates": null,
+      "meanScore": "9.29 to 9.2985 (confirm)",
+      "meanGrade": "B",
+      "universityTransitionRate": "95%+",
+      "highlights": "Ranked about #28 to #33 nationally among public schools",
+      "verify": true
+    },
+    {
+      "year": 2023,
+      "candidates": 303,
+      "meanScore": "9.206 to 9.21",
+      "meanGrade": "B",
+      "universityTransitionRate": "95.38% (289/303)",
+      "highlights": "4 A, 57 A-, 69 B+, 72 B, 72 B-, 45 C+; zero D or E",
+      "verify": false
+    },
+    {
+      "year": 2022,
+      "candidates": 361,
+      "meanScore": "9.9721",
+      "meanGrade": "B+",
+      "universityTransitionRate": "98.06% (354/361)",
+      "highlights": "49 A (plain); one of the highest cohorts in school history",
+      "verify": true
+    },
+    {
+      "year": 2021,
+      "candidates": 409,
+      "meanScore": "9.2445",
+      "meanGrade": "B",
+      "universityTransitionRate": "91.4% (374/409)",
+      "highlights": "Strong rebound during post-pandemic compressed calendar",
+      "verify": false
+    },
+    {
+      "year": 2020,
+      "candidates": null,
+      "meanScore": "9.05",
+      "meanGrade": "B",
+      "universityTransitionRate": "90%+",
+      "highlights": "Sustained 9.0+ national school benchmark",
+      "verify": true
+    }
+  ]
+}

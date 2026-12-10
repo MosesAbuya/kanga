@@ -1,0 +1,7 @@
+{
+  "slug": "sciences",
+  "name": "Department of Sciences (Biology, Chemistry, Physics)",
+  "summary": "Biology, Chemistry and Physics.",
+  "subjects": ["Biology", "Chemistry", "Physics"],
+  "image": "students-in-computer-lab"
+}

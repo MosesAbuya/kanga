@@ -1,0 +1,200 @@
+/**
+ * Kanga High School - Design Tokens
+ * All design values as CSS custom properties.
+ * No hard-coded hex values in components - everything comes from here.
+ * Source of truth: design_system.colors, design_system.typography, design_system.layout
+ */
+
+:root {
+  /* ============================================================
+     COLORS
+     Maroon, white and black are the official uniform colors.
+     No accent colours.
+     ============================================================ */
+  --color-maroon: #6E1423;
+  --color-maroon-deep: #4A0D18;
+  --color-black: #111010;
+  --color-white: #FFFFFF;
+  --color-paper: #F6F2EE;
+  --color-ink: #111010;
+  --color-ink-muted: rgba(17, 16, 16, 0.68);
+  --color-hairline: rgba(17, 16, 16, 0.16);
+  --color-hairline-on-dark: rgba(255, 255, 255, 0.22);
+  --color-line-track: rgba(17, 16, 16, 0.14);
+  --color-line-track-on-dark: rgba(255, 255, 255, 0.22);
+  --color-line-fill: #6E1423;
+  --color-line-fill-on-dark: #FFFFFF;
+
+  /* ============================================================
+     TYPOGRAPHY
+     Fluid clamp scale. All values use CSS variables for fonts.
+     ============================================================ */
+  --font-sans: var(--font-sans-loaded), system-ui, sans-serif;
+  --font-serif: var(--font-serif-loaded), Georgia, serif;
+  --font-script: var(--font-script-loaded), cursive;
+
+  /* Display XL: clamp(3.25rem, 8vw, 8.5rem) */
+  --text-display-xl: clamp(3.25rem, 8vw, 8.5rem);
+  --text-display-xl-lh: 0.95;
+  --text-display-xl-ls: -0.02em;
+
+  /* Display LG: clamp(2.5rem, 5.5vw, 5.5rem) */
+  --text-display-lg: clamp(2.5rem, 5.5vw, 5.5rem);
+  --text-display-lg-lh: 1.0;
+  --text-display-lg-ls: -0.015em;
+
+  /* H1: clamp(2.25rem, 4.5vw, 4.25rem) */
+  --text-h1: clamp(2.25rem, 4.5vw, 4.25rem);
+  --text-h1-lh: 1.05;
+
+  /* H2: clamp(1.75rem, 3.2vw, 3rem) */
+  --text-h2: clamp(1.75rem, 3.2vw, 3rem);
+  --text-h2-lh: 1.1;
+
+  /* H3: clamp(1.25rem, 2vw, 1.75rem) */
+  --text-h3: clamp(1.25rem, 2vw, 1.75rem);
+  --text-h3-lh: 1.2;
+
+  /* Body LG: clamp(1.125rem, 1.4vw, 1.375rem) */
+  --text-body-lg: clamp(1.125rem, 1.4vw, 1.375rem);
+  --text-body-lg-lh: 1.55;
+
+  /* Body: 1rem to 1.0625rem */
+  --text-body: 1rem;
+  --text-body-lh: 1.65;
+
+  /* Eyebrow: 0.8125rem, uppercase, letter-spacing 0.14em, weight 500 */
+  --text-eyebrow: 0.8125rem;
+  --text-eyebrow-ls: 0.14em;
+  --text-eyebrow-weight: 500;
+
+  /* Quote: serif, clamp(1.75rem, 3.4vw, 3.25rem) */
+  --text-quote: clamp(1.75rem, 3.4vw, 3.25rem);
+  --text-quote-lh: 1.12;
+
+  /* ============================================================
+     SHAPE & SURFACE
+     Zero border radius everywhere. Sharp corners only.
+     ============================================================ */
+  --radius: 0;
+  --border-width: 1px;
+  --border-color: var(--color-hairline);
+  --border-color-dark: var(--color-hairline-on-dark);
+
+  /* ============================================================
+     LAYOUT
+     12-column grid, max content width 1440px
+     ============================================================ */
+  --container-max: 1440px;
+  --gutter-outer: clamp(1.25rem, 4vw, 4rem);
+  --gutter-column: clamp(1rem, 2vw, 2rem);
+  --section-space: clamp(5rem, 10vw, 10rem);
+  --left-rail-width: clamp(32px, 3vw, 48px);
+
+  /* ============================================================
+     BREAKPOINTS (for reference in JS/CSS)
+     ============================================================ */
+  --bp-sm: 640px;
+  --bp-md: 768px;
+  --bp-lg: 1024px;
+  --bp-xl: 1280px;
+  --bp-2xl: 1536px;
+
+  /* ============================================================
+     MOTION
+     Easing and duration tokens
+     ============================================================ */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1); /* power3.out equivalent */
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1); /* power3.inOut equivalent */
+  --duration-fast: 0.4s;
+  --duration-base: 0.6s;
+  --duration-slow: 1.2s;
+  --stagger-base: 0.07s;
+
+  /* ============================================================
+     Z-INDEX SCALE
+     ============================================================ */
+  --z-bg: 0;
+  --z-content: 10;
+  --z-line: 20;
+  --z-menu-btn: 100;
+  --z-menu-overlay: 200;
+  --z-menu-panels: 210;
+  --z-menu-content: 220;
+  --z-toast: 300;
+}
+
+/* ============================================================
+   DARK SECTION OVERRIDES
+   Applied via data-theme="dark" on section elements
+   ============================================================ */
+[data-theme="dark"] {
+  --color-bg: var(--color-black);
+  --color-text: var(--color-white);
+  --color-text-muted: rgba(255, 255, 255, 0.7);
+  --color-hairline: var(--color-hairline-on-dark);
+  --color-line-fill: var(--color-line-fill-on-dark);
+  --color-line-track: var(--color-line-track-on-dark);
+}
+
+/* ============================================================
+   LIGHT SECTION DEFAULTS
+   ============================================================ */
+:root,
+[data-theme="light"] {
+  --color-bg: var(--color-white);
+  --color-text: var(--color-ink);
+  --color-text-muted: var(--color-ink-muted);
+}
+
+/* ============================================================
+   PAPER BACKGROUND (for alternating sections)
+   ============================================================ */
+[data-theme="paper"] {
+  --color-bg: var(--color-paper);
+  --color-text: var(--color-ink);
+  --color-text-muted: var(--color-ink-muted);
+}
+
+/* ============================================================
+   MAROON DEEP BACKGROUND
+   ============================================================ */
+[data-theme="maroon-deep"] {
+  --color-bg: var(--color-maroon-deep);
+  --color-text: var(--color-white);
+  --color-text-muted: rgba(255, 255, 255, 0.7);
+  --color-hairline: var(--color-hairline-on-dark);
+  --color-line-fill: var(--color-line-fill-on-dark);
+  --color-line-track: var(--color-line-track-on-dark);
+}
+
+/* ============================================================
+   FOCUS STYLES
+   Sharp 2px maroon outline, offset 2px. No soft glows.
+   ============================================================ */
+:focus-visible {
+  outline: 2px solid var(--color-maroon);
+  outline-offset: 2px;
+}
+
+/* ============================================================
+   SELECTION STYLES
+   ============================================================ */
+::selection {
+  background: var(--color-maroon);
+  color: var(--color-white);
+}
+
+/* ============================================================
+   REDUCED MOTION
+   ============================================================ */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
